@@ -1,4 +1,4 @@
-Thu Nov 19 15:11:07 CET 2026
+Wed Dec  2 13:16:34 CET 2026
 archiv_mannschaften.html
 Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "70px"
@@ -98,7 +98,8 @@ line 175 column 9 - Warning: <table> lacks "summary" attribute
 line 276 column 11 - Warning: <a> proprietary attribute "download"
 line 277 column 55 - Warning: <img> attribute "width" has invalid value "30px"
 line 277 column 55 - Warning: <img> attribute "height" has invalid value "30px"
-line 425 column 9 - Warning: <table> lacks "summary" attribute
+line 426 column 9 - Warning: <table> lacks "summary" attribute
+line 459 column 9 - Warning: <table> lacks "summary" attribute
 jugend.html
 Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "70px"
@@ -130,9 +131,10 @@ line 13 column 11 - Warning: <img> attribute "width" has invalid value "70px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 166 column 9 - Warning: <table> lacks "summary" attribute
-line 200 column 9 - Warning: <table> lacks "summary" attribute
-line 262 column 9 - Warning: <table> lacks "summary" attribute
+line 161 column 9 - Warning: <table> lacks "summary" attribute
+line 179 column 9 - Warning: <table> lacks "summary" attribute
+line 213 column 9 - Warning: <table> lacks "summary" attribute
+line 275 column 9 - Warning: <table> lacks "summary" attribute
 turniere_stm.html
 Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "70px"
@@ -141,7 +143,7 @@ line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 164 column 28 - Warning: <img> attribute "width" has invalid value "30px"
 line 164 column 28 - Warning: <img> attribute "height" has invalid value "30px"
-line 174 column 9 - Warning: <table> lacks "summary" attribute
+line 172 column 1 - Warning: <table> lacks "summary" attribute
 turniere_vm.html
 Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "70px"
@@ -151,14 +153,15 @@ line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 159 column 11 - Warning: <a> proprietary attribute "download"
 line 160 column 55 - Warning: <img> attribute "width" has invalid value "30px"
 line 160 column 55 - Warning: <img> attribute "height" has invalid value "30px"
-line 170 column 9 - Warning: <table> lacks "summary" attribute
-line 274 column 9 - Warning: <table> lacks "summary" attribute
-line 364 column 9 - Warning: <table> lacks "summary" attribute
-line 482 column 9 - Warning: <table> lacks "summary" attribute
-line 586 column 9 - Warning: <table> lacks "summary" attribute
-line 704 column 9 - Warning: <table> lacks "summary" attribute
-line 780 column 9 - Warning: <table> lacks "summary" attribute
-line 884 column 9 - Warning: <table> lacks "summary" attribute
+line 171 column 9 - Warning: <table> lacks "summary" attribute
+line 275 column 9 - Warning: <table> lacks "summary" attribute
+line 379 column 9 - Warning: <table> lacks "summary" attribute
+line 469 column 9 - Warning: <table> lacks "summary" attribute
+line 587 column 9 - Warning: <table> lacks "summary" attribute
+line 691 column 9 - Warning: <table> lacks "summary" attribute
+line 809 column 9 - Warning: <table> lacks "summary" attribute
+line 885 column 9 - Warning: <table> lacks "summary" attribute
+line 989 column 9 - Warning: <table> lacks "summary" attribute
 turniere.html
 Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "70px"

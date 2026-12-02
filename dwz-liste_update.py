@@ -16,8 +16,10 @@ def replace_umlauts(string):    # self explanatory
 # Wegen einer Ladeseite funktioniert das leider nicht mehr:
 # url = 'https://www.schachbund.de/dwz-vereine/53002.html'
 # content_list = requests.get(url).text.split('\n')   # get html data from dsb website
-with open('53002.html') as f:   # diese Datei muss leider manuell heruntergeladen werden: https://www.schachbund.de/dwz-vereine/53002.html -> developer tools -> show page source -> download file
-    content_list = f.read().splitlines()
+# with open('53002.html') as f:   # diese Datei muss leider manuell heruntergeladen werden: https://www.schachbund.de/dwz-vereine/53002.html -> developer tools -> show page source -> download file
+#     content_list = f.read().splitlines()
+url = 'https://www.schachbund.de/index.php/dwz-vereine/53002.html'
+content_list = requests.get(url).text.split('\n')   # get html data from dsb website
 
 data = []
 i = content_list.index('<table class="body tablesorter">')+12   # start of relevant content
