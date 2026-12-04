@@ -1,4 +1,4 @@
-Thu Dec  3 15:20:53 CET 2026
+Fri Dec  4 13:46:37 CET 2026
 archiv_mannschaften.html
 Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
@@ -102,10 +102,11 @@ line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 156 column 28 - Warning: <img> attribute "width" has invalid value "30px"
-line 156 column 28 - Warning: <img> attribute "height" has invalid value "30px"
-line 165 column 28 - Warning: <img> attribute "width" has invalid value "30px"
-line 165 column 28 - Warning: <img> attribute "height" has invalid value "30px"
+line 153 column 17 - Warning: <table> lacks "summary" attribute
+line 178 column 28 - Warning: <img> attribute "width" has invalid value "30px"
+line 178 column 28 - Warning: <img> attribute "height" has invalid value "30px"
+line 198 column 28 - Warning: <img> attribute "width" has invalid value "30px"
+line 198 column 28 - Warning: <img> attribute "height" has invalid value "30px"
 jugend.html
 Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
