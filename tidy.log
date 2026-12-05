@@ -1,18 +1,14 @@
-Fri Dec  4 13:46:37 CET 2026
+Sat Dec  5 14:17:40 CET 2026
 archiv_mannschaften.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 162 column 9 - Warning: <table> lacks "summary" attribute
 archiv_turniere.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 158 column 9 - Warning: <table> lacks "summary" attribute
 line 182 column 24 - Warning: <img> attribute "width" has invalid value "30px"
 line 182 column 24 - Warning: <img> attribute "height" has invalid value "30px"
 line 199 column 24 - Warning: <img> attribute "width" has invalid value "30px"
@@ -56,134 +52,92 @@ line 442 column 24 - Warning: <img> attribute "height" has invalid value "30px"
 line 452 column 24 - Warning: <img> attribute "width" has invalid value "30px"
 line 452 column 24 - Warning: <img> attribute "height" has invalid value "30px"
 archiv.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 dfmm-lv.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 186 column 12 - Warning: <a> proprietary attribute "download"
 dwz-liste.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 146 column 9 - Warning: <table> lacks "summary" attribute
 impressum.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 157 column 9 - Warning: <table> lacks "summary" attribute
-line 183 column 9 - Warning: <table> lacks "summary" attribute
-line 496 column 13 - Warning: <table> lacks "summary" attribute
+line 346 column 13 - Warning: <ol> attribute "type" not allowed for HTML Proprietary
+line 667 column 13 - Warning: <ol> attribute "type" not allowed for HTML Proprietary
 index.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 195 column 9 - Warning: <table> lacks "summary" attribute
-line 296 column 11 - Warning: <a> proprietary attribute "download"
-line 297 column 55 - Warning: <img> attribute "width" has invalid value "30px"
-line 297 column 55 - Warning: <img> attribute "height" has invalid value "30px"
-line 446 column 9 - Warning: <table> lacks "summary" attribute
-line 479 column 9 - Warning: <table> lacks "summary" attribute
+line 322 column 54 - Warning: <img> attribute "width" has invalid value "30px"
+line 322 column 54 - Warning: <img> attribute "height" has invalid value "30px"
+line 578 column 14 - Warning: <iframe> attribute "frameborder" not allowed for HTML Proprietary
+line 578 column 14 - Warning: <iframe> attribute "scrolling" not allowed for HTML Proprietary
 jubilaeum.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 153 column 17 - Warning: <table> lacks "summary" attribute
-line 178 column 28 - Warning: <img> attribute "width" has invalid value "30px"
-line 178 column 28 - Warning: <img> attribute "height" has invalid value "30px"
-line 198 column 28 - Warning: <img> attribute "width" has invalid value "30px"
-line 198 column 28 - Warning: <img> attribute "height" has invalid value "30px"
+line 182 column 31 - Warning: <img> attribute "width" has invalid value "30px"
+line 182 column 31 - Warning: <img> attribute "height" has invalid value "30px"
+line 216 column 31 - Warning: <img> attribute "width" has invalid value "30px"
+line 216 column 31 - Warning: <img> attribute "height" has invalid value "30px"
 jugend.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 369 column 9 - Warning: <table> lacks "summary" attribute
-line 472 column 9 - Warning: <table> lacks "summary" attribute
 kalender.html
-Config: unknown option: preserve-entities
 line 15 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 15 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 24 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 24 column 11 - Warning: <img> attribute "height" has invalid value "70px"
+line 147 column 9 - Warning: <iframe> attribute "frameborder" not allowed for HTML Proprietary
+line 147 column 9 - Warning: <iframe> attribute "scrolling" not allowed for HTML Proprietary
 mannschaften.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 166 column 13 - Warning: <table> lacks "summary" attribute
-line 242 column 13 - Warning: <table> lacks "summary" attribute
-line 321 column 13 - Warning: <table> lacks "summary" attribute
-line 397 column 13 - Warning: <table> lacks "summary" attribute
-line 444 column 13 - Warning: <table> lacks "summary" attribute
 turniere_schlopo.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 167 column 9 - Warning: <table> lacks "summary" attribute
-line 185 column 9 - Warning: <table> lacks "summary" attribute
-line 219 column 9 - Warning: <table> lacks "summary" attribute
-line 281 column 9 - Warning: <table> lacks "summary" attribute
 turniere_stm.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 170 column 28 - Warning: <img> attribute "width" has invalid value "30px"
-line 170 column 28 - Warning: <img> attribute "height" has invalid value "30px"
-line 180 column 9 - Warning: <table> lacks "summary" attribute
+line 170 column 27 - Warning: <img> attribute "width" has invalid value "30px"
+line 170 column 27 - Warning: <img> attribute "height" has invalid value "30px"
 turniere_vm.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 165 column 11 - Warning: <a> proprietary attribute "download"
-line 166 column 55 - Warning: <img> attribute "width" has invalid value "30px"
-line 166 column 55 - Warning: <img> attribute "height" has invalid value "30px"
-line 177 column 9 - Warning: <table> lacks "summary" attribute
-line 281 column 9 - Warning: <table> lacks "summary" attribute
-line 385 column 9 - Warning: <table> lacks "summary" attribute
-line 475 column 9 - Warning: <table> lacks "summary" attribute
-line 593 column 9 - Warning: <table> lacks "summary" attribute
-line 697 column 9 - Warning: <table> lacks "summary" attribute
-line 815 column 9 - Warning: <table> lacks "summary" attribute
-line 891 column 9 - Warning: <table> lacks "summary" attribute
-line 995 column 9 - Warning: <table> lacks "summary" attribute
+line 166 column 54 - Warning: <img> attribute "width" has invalid value "30px"
+line 166 column 54 - Warning: <img> attribute "height" has invalid value "30px"
 turniere.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 vereinsgeschichte.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
-line 505 column 9 - Warning: <table> lacks "summary" attribute
 vorstand.html
-Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
 line 13 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
