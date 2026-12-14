@@ -55,7 +55,7 @@ with open(filename, 'w') as ofh:
             for entry in data:
                 ofh.write(('<tr>'+'<td>{}</td>'*4+'</tr>\n').format(*entry))
             ofh.write('</table>\n')
-            ofh.write('<p style="text-align: center;">Stand: {}. Immer aktuell auf der <a href="https://www.schachbund.de/dwz-vereine/53002.html" target="_blank">Seite des DSB</a>.</p>\n'.format(datetime.datetime.today().strftime('%d.%m.%Y')))
+            ofh.write('<p style="text-align: center;">Stand: {}. Immer aktuell auf der <a href="https://www.schachbund.de/index.php/dwz-vereine/53002.html" target="_blank">Seite des DSB</a>.</p>\n'.format(datetime.datetime.today().strftime('%d.%m.%Y')))
             relevant = False    # toggle so that until key_stop everything (old) is discarded
         if 'key_stop' in line:
             relevant = True     # toggle on, the remaining lines are copied
