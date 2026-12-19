@@ -1,4 +1,4 @@
-Wed Dec 16 15:53:16 CET 2026
+Sat Dec 19 15:29:24 CET 2026
 archiv_mannschaften.html
 Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
@@ -100,7 +100,7 @@ line 187 column 9 - Warning: <table> lacks "summary" attribute
 line 288 column 11 - Warning: <a> proprietary attribute "download"
 line 289 column 56 - Warning: <img> attribute "width" has invalid value "30px"
 line 289 column 56 - Warning: <img> attribute "height" has invalid value "30px"
-line 311 column 9 - Warning: <table> lacks "summary" attribute
+line 316 column 13 - Warning: <table> lacks "summary" attribute
 jubilaeum.html
 Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
@@ -110,8 +110,8 @@ line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 153 column 9 - Warning: <table> lacks "summary" attribute
 line 182 column 32 - Warning: <img> attribute "width" has invalid value "30px"
 line 182 column 32 - Warning: <img> attribute "height" has invalid value "30px"
-line 216 column 32 - Warning: <img> attribute "width" has invalid value "30px"
-line 216 column 32 - Warning: <img> attribute "height" has invalid value "30px"
+line 217 column 32 - Warning: <img> attribute "width" has invalid value "30px"
+line 217 column 32 - Warning: <img> attribute "height" has invalid value "30px"
 jugend.html
 Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
@@ -155,7 +155,7 @@ line 22 column 11 - Warning: <img> attribute "width" has invalid value "60px"
 line 22 column 11 - Warning: <img> attribute "height" has invalid value "70px"
 line 170 column 28 - Warning: <img> attribute "width" has invalid value "30px"
 line 170 column 28 - Warning: <img> attribute "height" has invalid value "30px"
-line 180 column 9 - Warning: <table> lacks "summary" attribute
+line 178 column 1 - Warning: <table> lacks "summary" attribute
 turniere_vm.html
 Config: unknown option: preserve-entities
 line 13 column 11 - Warning: <img> attribute "width" has invalid value "104px"
